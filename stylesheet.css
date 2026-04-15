@@ -1,0 +1,33 @@
+*
+{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  "Poppins", sans-serif;
+}
+
+body{
+  color: aliceblue;
+  background-image:  linear-gradient(rgb(22, 154, 22),rgb(67, 100, 67));
+}
+
+.login-bg {
+  
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: rgba(123, 115, 115, 0.715);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.login-container h2 {
+  padding-bottom: 10px;
+}
